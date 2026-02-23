@@ -2,8 +2,12 @@ public Class Demo
 {
 
 
-
-
+public static void add()
+{
+int a= 10;
+int b= 20;
+c = a+b;
+System.out.println(c)
 
 
 
