@@ -15,7 +15,7 @@ System.out.println(c)
 
 public Static void main(String[] args)
 {
-
+Demo.add();
 }
 
 }
